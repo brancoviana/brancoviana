@@ -1,57 +1,24 @@
-# Hi, I'm Branco Viana 👋
+# Emerson Viana
 
-**Software engineer building AI-powered products that run in the real world.**
-I take messy, real-world problems (unstructured screens, unreliable data, strict privacy rules) and turn them into
-tested, production-grade software. Today I'm focused on **applied AI and forward-deployed engineering**.
+I'm a QA engineer from São Paulo, Brazil. I've worked in IT since 2003, mostly on testing: manual tests, and automation with C# and Selenium on Azure DevOps.
 
-📍 Brazil · 🇧🇷 Portuguese (native) · 🇺🇸 English · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+On the side I build my own apps, and lately I do it with AI coding tools. I write the specs and the tests, the AI writes a good part of the code, and I review what comes out. Some of it works great and some of it doesn't. I'm still learning where the limit is.
 
----
+I speak Portuguese (native) and I'm improving my English, mostly technical English for now.
 
-## 🏅 Certifications
+## Certifications
 
-| | Certification | Valid until |
-|---|---|---|
-| ![Expert](https://img.shields.io/badge/Microsoft-Expert-0078D4?logo=microsoft) | **DevOps Engineer Expert** (AZ-400) | Oct 2027 |
-| ![Associate](https://img.shields.io/badge/Microsoft-Associate-0078D4?logo=microsoft) | **Azure AI Engineer Associate** (AI-102) | Aug 2027 |
-| ![Associate](https://img.shields.io/badge/Microsoft-Associate-0078D4?logo=microsoft) | **Azure Developer Associate** (AZ-204) | Jun 2027 |
-| ![MCP](https://img.shields.io/badge/Microsoft-Certified%20since%202009-555) | Microsoft Certified Professional | 2009 |
+- Azure DevOps Engineer Expert (AZ-400), valid until Oct 2027
+- Azure AI Engineer Associate (AI-102), valid until Aug 2027
+- Azure Developer Associate (AZ-204), valid until Jun 2027
+- Microsoft Certified Professional since 2009
 
----
+## Projects
 
-## 🚀 Featured work
+**[RotaCerta](https://github.com/brancoviana/rotacerta-case-study)**: an Android app for rideshare drivers. It reads the ride offer from the screen and shows right away if the ride is worth it (money per km, per hour, and what's left after costs). The code is private, but I wrote a case study.
 
-### 🚗 [RotaCerta: real-time copilot for rideshare drivers](https://github.com/brancoviana/rotacerta-case-study)
-Android app that reads Uber / 99 / inDrive ride offers from the screen (accessibility + on-device OCR) and tells the
-driver in under a second whether the ride is worth it (R$/km, R$/hour, profit).
-**Java · Android · ML Kit OCR · Python backend · 2,000+ automated tests · CI/CD · multi-agent AI development workflow**
+**Triagem Familiar**: a Flutter app where families answer public-domain questionnaires (ADHD, autism, anxiety, depression). It works fully offline and the data is encrypted. Private for now.
 
-### 🧠 Triagem Familiar: privacy-first neurodevelopmental screening
-Flutter app for families: validated public-domain questionnaires (ADHD, autism, anxiety, depression), multi-profile,
-100% offline, AES-256-GCM encryption, designed around Brazil's LGPD. Separate staging/production builds with a gated
-release flow. *(private, demo on request)*
+**Fábrica de Cortes**: a browser tool that builds short videos from a JSON recipe, with captions, voice and crop. I made it so an AI agent can run it from start to end. Private for now.
 
-### 🎬 Fábrica de Cortes: video pipeline designed to be operated by an AI agent
-Browser-only tool that turns a JSON "recipe" into short-form videos: Whisper captions, neural TTS, face-tracking
-crop and A/B hooks. Built so an AI agent (Claude in Chrome) can drive it end to end. *(private, demo on request)*
-
-### 🧩 [Azulejo](https://github.com/brancoviana/Azulejo): offline puzzle game
-PWA + Android APK, pure-logic core with tests, automated release pipeline. [Play it](https://brancoviana.github.io/Azulejo/)
-
----
-
-## 🛠️ How I work
-
-- **Ship to real users, then let reality drive the tests.** Every production bug becomes a failing test first
-  (real screens, real days replayed) and only then gets fixed.
-- **AI-native engineering.** I run teams of AI coding agents with clear roles (implementer, acceptance tester,
-  independent reviewer, designer, release gate), plus hard guardrails so nothing ships unreviewed.
-- **Privacy and compliance by design**: on-device processing, encryption, LGPD-aware flows.
-- **DevOps from day one**: CI quality gates, multi-version test matrices, reproducible signed releases.
-
-## 🧰 Stack
-
-`Python` `Java` `Dart/Flutter` `JavaScript/React` `C#/.NET` ·
-`Azure` `Azure OpenAI` `Azure AI Search` `Azure DevOps` `GitHub Actions` ·
-`LLM APIs (Claude, OpenAI)` `Agents & tool use` `MCP` `RAG` ·
-`Android` `ML Kit / OCR` `SQLite` `Linux / VPS`
+**[Azulejo](https://github.com/brancoviana/Azulejo)**: a small offline puzzle game, web and Android. You can [play it here](https://brancoviana.github.io/Azulejo/).
